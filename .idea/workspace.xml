@@ -5,20 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2db88a21-0954-4644-b03e-78cd899a4c6a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Adminka.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/templates/add_category.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/templates/add_order_details.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/templates/add_orders.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/templates/add_product.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/templates/add_suppliers.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/templates/category.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/templates/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/adminapp/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/adminapp/templates/update_category.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/adminapp/templates/update_product.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/media/photo/2025/10/29/SAMSUNG_Galaxy_A15_Smartphone_128Go_Bleu_nuit.jpeg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/adminapp/templates/add_orders.html" beforeDir="false" afterPath="$PROJECT_DIR$/adminapp/templates/add_orders.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/adminapp/templates/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/adminapp/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/adminapp/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/adminapp/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/adminapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/adminapp/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,26 +33,28 @@
   </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/adminapp/forms.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/adminapp/templates/index.html" root0="SKIP_INSPECTION" />
     <setting file="file://$PROJECT_DIR$/adminapp/views.py" root0="SKIP_INSPECTION" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 2
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="34jZgh3AVJa2qMUKusEGYIs6dxr" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
